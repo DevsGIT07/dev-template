@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Employee Payslips</title>
+
+<link rel="stylesheet" href="payslips.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="payslip-card">
+
+<h2>My Payslips</h2>
+
+<div class="employee-info">
+
+<div class="input-group">
+<label>Employee ID</label>
+<input type="text" value="EMP1023" readonly>
+</div>
+
+<div class="input-group">
+<label>Employee Name</label>
+<input type="text" value="Devendhar" readonly>
+</div>
+
+</div>
+
+<div class="filter-section">
+
+<select>
+<option>2026</option>
+<option>2025</option>
+<option>2024</option>
+</select>
+
+<select>
+<option>All Months</option>
+<option>January</option>
+<option>February</option>
+<option>March</option>
+<option>April</option>
+<option>May</option>
+<option>June</option>
+<option>July</option>
+<option>August</option>
+<option>September</option>
+<option>October</option>
+<option>November</option>
+<option>December</option>
+</select>
+
+<button class="filter-btn">Filter</button>
+
+</div>
+
+<div class="table-section">
+
+<table>
+
+<thead>
+
+<tr>
+<th>Month</th>
+<th>Year</th>
+<th>Gross Salary</th>
+<th>Net Salary</th>
+<th>Status</th>
+<th>Download</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>January</td>
+<td>2026</td>
+<td>₹45,000</td>
+<td>₹40,500</td>
+<td class="generated">Generated</td>
+<td><button class="download-btn">Download</button></td>
+</tr>
+
+<tr>
+<td>February</td>
+<td>2026</td>
+<td>₹45,000</td>
+<td>₹40,200</td>
+<td class="generated">Generated</td>
+<td><button class="download-btn">Download</button></td>
+</tr>
+
+<tr>
+<td>March</td>
+<td>2026</td>
+<td>₹45,000</td>
+<td>₹40,300</td>
+<td class="pending">Pending</td>
+<td>-</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<div class="btn-group">
+<a href="homepage.html" class="back-btn">← Back</a>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Todo</title>
+<link rel="stylesheet" href="todo.css">
+</head>
+
+<body>
+
+
+
+<!-- MAIN CONTAINER -->
+
+<div class="container">
+
+<!-- LEFT SECTION -->
+
+<div class="task-section">
+
+<h3>Today's Tasks</h3>
+
+<div class="task-card">
+
+<div class="task-left">
+<input type="checkbox">
+<div>
+<h4>Submit Daily Status Report</h4>
+<p>Due Today • 5:00 PM</p>
+</div>
+</div>
+
+<span class="priority high">High</span>
+
+</div>
+
+
+<div class="task-card">
+
+<div class="task-left">
+<input type="checkbox">
+<div>
+<h4>Client Meeting Preparation</h4>
+<p>11:30 AM</p>
+</div>
+</div>
+
+<span class="priority medium">Medium</span>
+
+</div>
+
+
+<div class="task-card completed">
+
+<div class="task-left">
+<input type="checkbox" checked>
+<div>
+<h4>Check Project Emails</h4>
+<p>Completed</p>
+</div>
+</div>
+
+<span class="priority low">Low</span>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT SECTION -->
+
+<div class="summary-section">
+
+<h3>Task Progress</h3>
+
+<div class="progress-box">
+
+<div class="progress-info">
+<span>Completed Tasks</span>
+<span>65%</span>
+</div>
+
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+
+</div>
+
+
+<h3>Upcoming Tasks</h3>
+
+<div class="upcoming">
+
+<div class="up-task">
+<h4>Update Project Documentation</h4>
+<p>Tomorrow</p>
+</div>
+
+<div class="up-task">
+<h4>Team Standup Meeting</h4>
+<p>9:30 AM</p>
+</div>
+
+<div class="up-task">
+<h4>Submit Expense Report</h4>
+<p>Friday</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- ADD TASK SECTION -->
+
+<div class="add-task">
+
+<h3>Add New Task</h3>
+
+<div class="task-form">
+
+<input type="text" placeholder="Enter task name">
+
+<select>
+<option>Priority</option>
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+</select>
+
+<input type="date">
+
+<button>Add Task</button>
+
+</div>
+
+</div>
+
+
+<!-- BACK BUTTON -->
+
+<div class="back-container">
+<a href="./homepage.html" class="back-btn">← Back to Dashboard</a>
+</div>
+
+</body>
+</html>

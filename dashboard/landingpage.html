@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nexi5 Portal | Smart Workforce Platform</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--primary:#3B82F6;
+--secondary:#1E40AF;
+--dark:#0f172a;
+--light:#f8fafc;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#f8fafc,#e8f0ff);
+color:#333;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 70px;
+background:white;
+position:sticky;
+top:0;
+box-shadow:0 4px 15px rgba(0,0,0,0.05);
+z-index:100;
+}
+
+.logo{
+font-size:22px;
+font-weight:700;
+color:var(--primary);
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#444;
+font-weight:500;
+}
+
+.btn{
+padding:10px 20px;
+border-radius:6px;
+text-decoration:none;
+font-weight:500;
+}
+
+.login{
+border:2px solid var(--primary);
+color:var(--primary);
+cursor: pointer;
+}
+
+.signup{
+background:linear-gradient(45deg,var(--primary),var(--secondary));
+color:white;
+cursor: pointer;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:120px 90px;
+background:
+linear-gradient(120deg,#eff6ff,#dbeafe),
+url("https://www.transparenttextures.com/patterns/cubes.png");
+}
+
+.hero-text{
+max-width:520px;
+}
+
+.hero-text h1{
+font-size:50px;
+margin-bottom:20px;
+color:var(--dark);
+}
+
+.hero-text p{
+margin-bottom:25px;
+font-size:18px;
+}
+
+
+
+.hero img{
+width:480px;
+border-radius:14px;
+box-shadow:0 25px 50px rgba(0,0,0,0.2);
+}
+
+/* STATS */
+
+.stats{
+display:flex;
+justify-content:center;
+gap:100px;
+padding:80px 20px;
+background:white;
+}
+
+.stat{
+text-align:center;
+}
+
+.stat h2{
+font-size:40px;
+color:var(--primary);
+}
+
+/* FEATURES */
+
+.features{
+padding:110px 70px;
+text-align:center;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+margin-top:60px;
+}
+
+.card{
+background:rgba(255,255,255,0.8);
+backdrop-filter:blur(6px);
+padding:35px;
+border-radius:14px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-12px);
+box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.icon{
+font-size:34px;
+margin-bottom:12px;
+}
+
+/* MODULES */
+
+.modules{
+padding:110px 70px;
+background:white;
+text-align:center;
+}
+
+.module-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:50px;
+}
+
+.module{
+padding:40px;
+border-radius:14px;
+background:linear-gradient(45deg,var(--primary),var(--secondary));
+color:white;
+font-weight:600;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+padding:110px 70px;
+text-align:center;
+}
+
+.test-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:50px;
+}
+
+.test-card{
+background:white;
+padding:30px;
+border-radius:14px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* CTA */
+
+.cta{
+padding:130px 20px;
+text-align:center;
+background:linear-gradient(45deg,var(--primary),var(--secondary));
+color:white;
+}
+
+.cta h2{
+font-size:38px;
+margin-bottom:20px;
+}
+
+.cta a{
+background:white;
+color:var(--primary);
+padding:14px 28px;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+background:var(--dark);
+color:white;
+padding:45px;
+text-align:center;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1024px){
+
+.feature-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.module-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.test-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero img{
+margin-top:40px;
+}
+
+}
+
+@media(max-width:768px){
+
+.feature-grid{
+grid-template-columns:1fr;
+}
+
+.module-grid{
+grid-template-columns:1fr;
+}
+
+.test-grid{
+grid-template-columns:1fr;
+}
+
+.stats{
+flex-direction:column;
+gap:40px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">Nexi5 Portal</div>
+
+<nav>
+<a href="#features">Features</a>
+<a href="#modules">Modules</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div>
+<a class="btn login" href="../loginpage.html">Login</a>
+<a class="btn signup" href="./signup.html">Sign Up</a>
+</div>
+
+</header>
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Revolutionize Workforce Management</h1>
+
+<p>
+Nexi5 Portal simplifies employee management, payroll automation, recruitment workflows and attendance tracking in one secure enterprise platform.
+</p>
+
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978">
+
+</section>
+
+
+<section class="stats">
+
+<div class="stat">
+<h2>10K+</h2>
+<p>HR Professionals</p>
+</div>
+
+<div class="stat">
+<h2>500+</h2>
+<p>Companies</p>
+</div>
+
+<div class="stat">
+<h2>1M+</h2>
+<p>Employees Managed</p>
+</div>
+
+</section>
+
+
+<section class="features" id="features">
+
+<h2>Powerful Platform Features</h2>
+
+<div class="feature-grid">
+
+<div class="card">
+<div class="icon">👨‍💼</div>
+<h3>Employee Management</h3>
+<p>Centralized employee records and organization charts.</p>
+</div>
+
+<div class="card">
+<div class="icon">📋</div>
+<h3>Recruitment</h3>
+<p>Applicant tracking and recruitment pipeline.</p>
+</div>
+
+<div class="card">
+<div class="icon">⏱</div>
+<h3>Attendance</h3>
+<p>Track working hours, leave and shifts.</p>
+</div>
+
+<div class="card">
+<div class="icon">💰</div>
+<h3>Payroll</h3>
+<p>Automated payroll processing and payslip downloads.</p>
+</div>
+
+<div class="card">
+<div class="icon">📈</div>
+<h3>Performance</h3>
+<p>Employee reviews and performance analytics.</p>
+</div>
+
+<div class="card">
+<div class="icon">🧾</div>
+<h3>Onboarding</h3>
+<p>Streamlined employee onboarding workflow.</p>
+</div>
+
+<div class="card">
+<div class="icon">🎁</div>
+<h3>Benefits</h3>
+<p>Manage employee benefits and insurance plans.</p>
+</div>
+
+<div class="card">
+<div class="icon">📊</div>
+<h3>Analytics</h3>
+<p>Advanced HR dashboards and reporting tools.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="modules" id="modules">
+
+<h2>Nexi5 Portal Modules</h2>
+
+<div class="module-grid">
+
+<div class="module">Admin Dashboard</div>
+<div class="module">HR Management</div>
+<div class="module">Employee Self Service</div>
+<div class="module">Recruitment System</div>
+<div class="module">Payroll System</div>
+<div class="module">Attendance Tracking</div>
+
+</div>
+
+</section>
+
+
+<section class="testimonials">
+
+<h2>What Teams Say</h2>
+
+<div class="test-grid">
+
+<div class="test-card">
+<p>"Nexi5 Portal completely streamlined our HR operations."</p>
+</div>
+
+<div class="test-card">
+<p>"Payroll and attendance management became effortless."</p>
+</div>
+
+<div class="test-card">
+<p>"A powerful HR platform for modern organizations."</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="cta" id="contact">
+
+<h2>Join 10,000+ HR Professionals</h2>
+
+<p>Start managing your workforce smarter with Nexi5 Portal.</p>
+
+<br>
+
+<a href="#">Sign Up Now</a>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Nexi5 Technologies. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

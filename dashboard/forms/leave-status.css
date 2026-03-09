@@ -1,0 +1,127 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    
+background-image: url("https://th.bing.com/th/id/OIP.JUUpF7C04WwQqAIjvgXFYAHaEK?w=332&h=187&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3");
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+padding: 100px;
+}
+
+.form-card{
+
+width:650px;
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+}
+
+.form-card h2{
+
+text-align:center;
+margin-bottom:25px;
+color:#333;
+}
+
+.input-group{
+
+margin-bottom:18px;
+display:flex;
+flex-direction:column;
+}
+
+.input-group label{
+
+font-weight:bold;
+margin-bottom:6px;
+color:#444;
+}
+
+.input-group input{
+
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:14px;
+}
+
+.status-table{
+
+margin-top:20px;
+}
+
+table{
+
+width:100%;
+border-collapse:collapse;
+}
+
+table th,
+table td{
+
+border:1px solid #ddd;
+padding:10px;
+text-align:center;
+font-size:14px;
+}
+
+table th{
+
+background:#4f46e5;
+color:white;
+}
+
+.approved{
+color:green;
+font-weight:bold;
+}
+
+.pending{
+color:orange;
+font-weight:bold;
+}
+
+.rejected{
+color:red;
+font-weight:bold;
+}
+
+.btn-group{
+
+margin-top:20px;
+display:flex;
+justify-content:flex-start;
+}
+
+.back-btn{
+
+text-decoration:none;
+background:#e5e7eb;
+padding:10px 20px;
+border-radius:6px;
+color:#333;
+font-weight:bold;
+}
+
+.back-btn:hover{
+background:#d1d5db;
+}
